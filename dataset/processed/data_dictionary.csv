@@ -1,0 +1,7 @@
+column,description
+frequency_hz,Frequency (Hz)
+angle_of_attack_deg,Angle of attack (degrees)
+chord_length_m,Chord length (m)
+velocity_ms,Free-stream velocity (m/s)
+displacement_thickness_m,Suction side displacement thickness (m)
+sound_pressure_db,"Scaled sound pressure level (dB), target"
