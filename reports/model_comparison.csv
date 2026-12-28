@@ -1,0 +1,5 @@
+model,cv_r2,cv_rmse_db,cv_rmse_std,cv_mae_db
+Random Forest,0.921,1.907,0.185,1.394
+Gradient Boosting,0.833,2.774,0.314,2.096
+Linear Regression,0.492,4.847,0.474,3.791
+Baseline(mean),-0.014,6.86,0.301,5.597
