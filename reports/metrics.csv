@@ -1,0 +1,2 @@
+model,test_r2,test_rmse_db,test_mae_db
+Gradient Boosting,0.954,1.521,0.98
